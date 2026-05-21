@@ -26,11 +26,48 @@ O projeto foi desenvolvido para uma operação real de e-commerce voltada ao mer
 ## Tecnologias utilizadas
 
 - Shopify
-- Liquid
-- HTML
-- CSS
+- Shopify Liquid
+- HTML5
+- CSS3
 - JavaScript
+- Responsive Design
 - HostGator
+
+---
+
+## Estrutura do projeto
+
+- Página inicial personalizada
+- Catálogo de produtos
+- Página de produto
+- Carrinho de compras
+- Layout responsivo para mobile
+- Estrutura internacional de vendas
+
+---
+
+## Desafios do projeto
+
+Durante o desenvolvimento do projeto foram trabalhados aspectos como:
+
+- Responsividade para diferentes dispositivos
+- Organização visual da loja
+- Estrutura de navegação
+- Experiência do usuário
+- Configuração para vendas internacionais
+
+---
+
+## Aprendizados
+
+Esse projeto contribuiu para meu desenvolvimento em:
+
+- Estruturação de e-commerce
+- Customização Shopify
+- HTML e CSS
+- Responsividade
+- Organização de projetos
+- Experiência prática com projetos reais
 
 ---
 
@@ -45,3 +82,9 @@ Desenvolver uma experiência profissional de e-commerce voltada para vendas inte
 Projeto concluído e utilizado em uma operação real de vendas internacionais utilizando Shopify.
 
 Atualmente o projeto não se encontra mais disponível publicamente online, porém o repositório foi mantido como parte do portfólio profissional.
+
+---
+
+## Autor
+
+Fabricio Mergen de Oliveira
